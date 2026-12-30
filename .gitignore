@@ -6,6 +6,7 @@ node_modules/
 # Expo
 .expo/
 dist/
+dist-ios/
 web-build/
 expo-env.d.ts
 
@@ -36,8 +37,16 @@ yarn-error.*
 # typescript
 *.tsbuildinfo
 
+# generated audit reports
+audit-*.json
+
 example
 
 # generated native folders
 /ios
 /android
+
+# env files (all, not just *.local)
+.env
+.env.*
+!.env.example
